@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.env*
+!.env.example
+!.env.cloud.example
+*.log
+*.backup
+*.tsbuildinfo

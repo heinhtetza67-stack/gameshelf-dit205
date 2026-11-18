@@ -1,0 +1,65 @@
+[
+  {
+    "id": "demo-review-1",
+    "game_id": "neon-drift",
+    "user_id": "demo-reviewer-1",
+    "name": "Demo reviewer 1",
+    "rating": 5,
+    "body": "The neon city and synthwave racing concept would make an exciting combination. Car customization is the feature I would most like to try.",
+    "created": "2026-11-16T00:00:00.000Z"
+  },
+  {
+    "id": "demo-review-2",
+    "game_id": "neon-drift",
+    "user_id": "demo-reviewer-2",
+    "name": "Demo reviewer 2",
+    "rating": 4,
+    "body": "The midnight circuits sound fun. I would like to see accessibility options and an easier practice mode for new racers.",
+    "created": "2026-11-16T00:00:00.000Z"
+  },
+  {
+    "id": "demo-review-3",
+    "game_id": "echoes",
+    "user_id": "demo-reviewer-3",
+    "name": "Demo reviewer 3",
+    "rating": 5,
+    "body": "Floating ruins and ancient machines make this adventure concept intriguing. Exploration and environmental puzzles would suit it well.",
+    "created": "2026-11-16T00:00:00.000Z"
+  },
+  {
+    "id": "demo-review-4",
+    "game_id": "orbital",
+    "user_id": "demo-reviewer-4",
+    "name": "Demo reviewer 4",
+    "rating": 4,
+    "body": "A deserted space station is a strong setting for a tense action game. The missing-crew mystery gives the concept a clear hook.",
+    "created": "2026-11-16T00:00:00.000Z"
+  },
+  {
+    "id": "demo-review-5",
+    "game_id": "moss",
+    "user_id": "demo-reviewer-5",
+    "name": "Demo reviewer 5",
+    "rating": 5,
+    "body": "This cozy farming concept looks like a relaxing break between action games. Seasonal crops and friendly neighbors would add variety.",
+    "created": "2026-11-16T00:00:00.000Z"
+  },
+  {
+    "id": "demo-review-6",
+    "game_id": "iron",
+    "user_id": "demo-reviewer-6",
+    "name": "Demo reviewer 6",
+    "rating": 4,
+    "body": "Trade routes and city-state diplomacy could make for interesting strategic choices. A guided tutorial would help beginners.",
+    "created": "2026-11-16T00:00:00.000Z"
+  },
+  {
+    "id": "demo-review-7",
+    "game_id": "deep",
+    "user_id": "demo-reviewer-7",
+    "name": "Demo reviewer 7",
+    "rating": 4,
+    "body": "An underwater kingdom is an imaginative RPG setting. I would love branching quests and a party with different abilities.",
+    "created": "2026-11-16T00:00:00.000Z"
+  }
+]
