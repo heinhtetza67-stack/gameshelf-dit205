@@ -67,7 +67,8 @@ export async function POST(req:Request){try{
         .bind(crypto.randomUUID(),d.title.trim(),d.genre,d.platform,d.description.trim(),'#b6f36a',d.title.trim().slice(0,2).toUpperCase(),d.year,imageUrl).run();
     }
   }else if(d.action==='deleteGame'){
-    if(user.role!=='Admin')return result({error:'Admin access required'},403);
+  if(!editor)
+    return result({error:'Editor access required'},403);
     if(!await db.prepare('SELECT id FROM games WHERE id=?').bind(String(d.id)).first())return result({error:'Game not found'},404);
     await db.batch([db.prepare('DELETE FROM reviews WHERE game_id=?').bind(d.id),db.prepare('DELETE FROM wishes WHERE game_id=?').bind(d.id),db.prepare('DELETE FROM games WHERE id=?').bind(d.id)]);
   }else if(d.action==='role'){

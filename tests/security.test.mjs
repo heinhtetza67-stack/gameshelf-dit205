@@ -31,8 +31,38 @@ assert.equal((await post({action:'wishlist',id:'g1',saved:'true'})).status,400);
 assert.equal(writes,0);
 assert.equal((await post({action:'wishlist',id:'g1',saved:true})).status,200);
 assert.equal((await post({action:'wishlist'},'https://attacker.example')).status,403);
-user.role='Editor';assert.equal((await post({action:'deleteGame',id:'g1'})).status,403);
-assert.equal((await post({action:'saveGame',title:'Test game',genre:'Action',platform:'PC',year:2026,description:'Test description for a new game'})).status,200);
+
+user.role = 'Editor';
+
+// Editor can delete games
+assert.equal(
+  (await post({ action: 'deleteGame', id: 'g1' })).status,
+  200
+);
+
+// Editor can add or edit games
+assert.equal(
+  (await post({
+    action: 'saveGame',
+    title: 'Test game',
+    genre: 'Action',
+    platform: 'PC',
+    year: 2026,
+    description: 'Test description for a new game'
+  })).status,
+  200
+);
+
+// Editor cannot change member roles
+assert.equal(
+  (await post({
+    action: 'role',
+    id: 'u1',
+    role: 'Admin'
+  })).status,
+  403
+);
+
 user.role='Gamer';assert.equal((await post({action:'saveGame'})).status,403);
 user.role='Admin';assert.equal((await post({action:'role',id:'u1',role:'Gamer'})).status,400);
 const cookieData=new Map();const cookies=async()=>({get:k=>cookieData.has(k)?{value:cookieData.get(k)}:undefined,set:(k,v)=>cookieData.set(k,v),delete:k=>cookieData.delete(k)});
