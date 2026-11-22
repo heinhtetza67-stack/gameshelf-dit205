@@ -1,8 +1,16 @@
+
 node_modules/
 .next/
+
+# Private environment files
 .env*
 !.env.example
 !.env.cloud.example
+
+# Logs and backups
 *.log
 *.backup
 *.tsbuildinfo
+
+# Vercel local configuration
+.vercel/
